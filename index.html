@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 15px 20px;
+      gap: 15px;
+      font-size: 13px;
+    }
+
+    header a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    header a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: -100px;
+    }
+
+    .logo {
+      font-size: 90px;
+      font-weight: bold;
+      letter-spacing: -5px;
+      margin-bottom: 25px;
+    }
+
+    .logo span:nth-child(1) { color: #4285F4; }
+    .logo span:nth-child(2) { color: #EA4335; }
+    .logo span:nth-child(3) { color: #FBBC04; }
+    .logo span:nth-child(4) { color: #4285F4; }
+    .logo span:nth-child(5) { color: #34A853; }
+    .logo span:nth-child(6) { color: #EA4335; }
+
+    .search-box {
+      width: 584px;
+      max-width: 90%;
+      margin-bottom: 30px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 12px 45px;
+      border: 1px solid #dfe1e5;
+      border-radius: 24px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .search-input:hover {
+      box-shadow: 0 1px 6px rgba(32,33,36,.28);
+      border-color: transparent;
+    }
+
+    .search-input:focus {
+      box-shadow: 0 1px 6px rgba(32,33,36,.28);
+      border-color: transparent;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: #f8f9fa;
+      border: 1px solid #f8f9fa;
+      border-radius: 4px;
+      color: #3c4043;
+      font-size: 14px;
+      padding: 10px 16px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      box-shadow: 0 1px 1px rgba(0,0,0,.1);
+      border: 1px solid #dadce0;
+    }
+
+    .languages {
+      font-size: 13px;
+      color: #3c4043;
+    }
+
+    .languages a {
+      color: #1a0dab;
+      text-decoration: none;
+      padding: 0 3px;
+    }
+
+    .languages a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #f2f2f2;
+      border-top: 1px solid #e4e4e4;
+    }
+
+    .footer-country {
+      padding: 15px 30px;
+      border-bottom: 1px solid #dadce0;
+      color: #70757a;
+      font-size: 15px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #70757a;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 0 15px;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#">Gmail</a>
+    <a href="#">Images</a>
+  </header>
+
+  <main>
+    <div class="logo">
+      <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+    </div>
+
+    <div class="search-box">
+      <input type="text" class="search-input">
+    </div>
+
+    <div class="buttons">
+      <button class="btn">Google Search</button>
+      <button class="btn">I'm Feeling Lucky</button>
+    </div>
+
+    <div class="languages">
+      Google offered in: 
+      <a href="#">हिन्दी</a>
+      <a href="#">বাংলা</a>
+      <a href="#">తెలుగు</a>
+      <a href="#">मराठी</a>
+      <a href="#">தமிழ்</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-country">India</div>
+    <div class="footer-links">
+      <div>
+        <a href="#">About</a>
+        <a href="#">Advertising</a>
+        <a href="#">Business</a>
+        <a href="#">How Search works</a>
+      </div>
+      <div>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Settings</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
